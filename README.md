@@ -49,7 +49,7 @@ An **Agentic RAG** backend that ingests PDFs, indexes them in PostgreSQL + PGVec
 
 A Python-based advisory tool applying LLM reasoning to personal financial planning.
 
-### 🔌 MCP & AWS Bedrock AgentCore *(in progress)*
+### 🔌 MCP & AWS Bedrock AgentCore
 
 Model Context Protocol server integration and enterprise **AWS Bedrock AgentCore** architecture — Gateway, Harness, Runtime, and Memory — including VPC/private-subnet network design, IAM-based auth, and security-control review.
 

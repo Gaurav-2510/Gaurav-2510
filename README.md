@@ -45,7 +45,7 @@ An **Agentic RAG** backend that ingests PDFs, indexes them in PostgreSQL + PGVec
 
 **Why it's interesting:** it's a complete loop, not just a retriever. Ingestion, agentic retrieval, OpenAI-compatible serving, distributed tracing, and automated RAG scoring — fully containerized with Docker Compose and a one-command `make up`.
 
-### �️ Predictive Maintenance Platform — Agentic Orchestration *(enterprise, internal)*
+### �️ Predictive Maintenance Platform — Agentic Orchestration
 
 A multi-agent platform that turns industrial maintenance work-order data into **failure predictions** and **grounded repair recommendations**. No public repo — architecture summary only.
 

@@ -36,7 +36,7 @@ An **Agentic RAG** backend that ingests PDFs, indexes them in PostgreSQL + PGVec
 |---------|-----------|
 | Document preprocessing | Docling |
 | Vector store | PostgreSQL + PGVector |
-| RAG framework | LlamaIndex |
+| Retrieval | Hybrid — vector + full-text, fused with Reciprocal Rank Fusion |
 | Multi-agent orchestration | CrewAI |
 | LLM / embeddings | Ollama (local or remote, configurable) |
 | PromptOps + tracing | Arize Phoenix |
@@ -45,7 +45,23 @@ An **Agentic RAG** backend that ingests PDFs, indexes them in PostgreSQL + PGVec
 
 **Why it's interesting:** it's a complete loop, not just a retriever. Ingestion, agentic retrieval, OpenAI-compatible serving, distributed tracing, and automated RAG scoring — fully containerized with Docker Compose and a one-command `make up`.
 
-### 💰 [Personal Finance Advisor](https://github.com/Gaurav-2510/personal-finance-adv)
+### �️ Predictive Maintenance Platform — Agentic Orchestration *(enterprise, internal)*
+
+A multi-agent platform that turns industrial maintenance work-order data into **failure predictions** and **grounded repair recommendations**. No public repo — architecture summary only.
+
+**Orchestration.** A **LangGraph** supervisor routes each request to one of six specialized agents (asset, KPI, visualization, reporting, work-order, knowledge search). Agents are discovered through a **registry** and declare the intents they handle, so adding an agent is a registration, not an edit to the router. Simple requests fan out to one agent; complex ones chain or run in parallel and merge.
+
+**The cheapest answer wins.** An **intent classifier + semantic cache** sits *in front of* the orchestrator, so a repeated or near-identical question short-circuits the entire agent pipeline — no planning, no tool calls, no LLM.
+
+**Layered RAG.** The search agent doesn't query every backend indiscriminately. A router picks the layer that fits the question — **vector** search for semantic similarity, **graph** traversal for entity relationships ("which assets share this component?"), **full-text** for exact identifiers like work-order numbers, or a hybrid of vector + graph — then unifies the candidates through a reranker.
+
+**Prediction.** Two subsystems run side by side: a classic ML pipeline (sentence embeddings + temporal/asset features → failure category, time-to-failure, and downtime regression) and a RAG + LLM failure-mode classifier with a three-tier candidate-retrieval fallback (embedding similarity → vector DB → keyword overlap) so it degrades instead of failing.
+
+**Why it's interesting:** the hard part was never the model. It's the routing — deciding which agent, which retrieval layer, and whether the system needs to think at all.
+
+`LangGraph` · `Multi-agent orchestration` · `Vector + Graph + Fulltext RAG` · `Semantic caching` · `Microservices` · `Module-federated micro-frontends`
+
+### �💰 [Personal Finance Advisor](https://github.com/Gaurav-2510/personal-finance-adv)
 
 A Python-based advisory tool applying LLM reasoning to personal financial planning.
 
@@ -60,12 +76,14 @@ Model Context Protocol server integration and enterprise **AWS Bedrock AgentCore
 **AI / ML & LLM Engineering**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=flat&logo=chainlink&logoColor=white)
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A5F?style=flat&logo=robotframework&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-6E56CF?style=flat&logo=anthropic&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-4B8BBE?style=flat)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![NVIDIA NIM](https://img.shields.io/badge/NVIDIA%20NIM-76B900?style=flat&logo=nvidia&logoColor=white)
 
 **LLMOps & Evaluation**
 
@@ -83,6 +101,10 @@ Model Context Protocol server integration and enterprise **AWS Bedrock AgentCore
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![PGVector](https://img.shields.io/badge/PGVector-336791?style=flat&logo=postgresql&logoColor=white)
+![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=flat&logo=milvus&logoColor=white)
+![ArangoDB](https://img.shields.io/badge/ArangoDB-DDE072?style=flat&logo=arangodb&logoColor=black)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
 **Cloud & Infrastructure**
 

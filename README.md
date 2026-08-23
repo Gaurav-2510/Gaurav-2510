@@ -2,13 +2,23 @@
 
 <p align="center">
   <b>Lead Software Engineer → AI/ML Architect</b><br>
-  11+ years building production software · Now designing agentic AI & RAG systems at enterprise scale
+  11+ years building production software · Now designing agentic AI &amp; RAG systems at enterprise scale
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gaurav2510/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:Gkumar25101994@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://gaurav-2510.github.io/"><img src="https://img.shields.io/badge/Portfolio-0b0f14?style=for-the-badge&logo=github&logoColor=4cc2ff" alt="Portfolio" /></a>
+  <a href="https://gaurav-2510.github.io/resume.html"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-4cc2ff?style=for-the-badge&logo=readdotcv&logoColor=04121b" alt="Résumé" /></a>
+  <a href="https://www.linkedin.com/in/gaurav2510/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:Gkumar25101994@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Gaurav-2510&color=4cc2ff&style=flat&label=profile+views" alt="profile views" />
+</p>
+
+> **📐 [Full case studies, architecture diagrams and résumé → gaurav-2510.github.io](https://gaurav-2510.github.io/)**
+> Six systems across industrial AI, supply planning, document intelligence and voice — each with the
+> architecture and the decisions that actually mattered.
 
 ---
 
@@ -45,7 +55,7 @@ An **Agentic RAG** backend that ingests PDFs, indexes them in PostgreSQL + PGVec
 
 **Why it's interesting:** it's a complete loop, not just a retriever. Ingestion, agentic retrieval, OpenAI-compatible serving, distributed tracing, and automated RAG scoring — fully containerized with Docker Compose and a one-command `make up`.
 
-### �️ Predictive Maintenance Platform — Agentic Orchestration
+### 🛠️ Predictive Maintenance Platform — Agentic Orchestration
 
 A multi-agent platform that turns industrial maintenance work-order data into **failure predictions** and **grounded repair recommendations**. No public repo — architecture summary only.
 
@@ -61,7 +71,7 @@ A multi-agent platform that turns industrial maintenance work-order data into **
 
 `LangGraph` · `Multi-agent orchestration` · `Vector + Graph + Fulltext RAG` · `Semantic caching` · `Microservices` · `Module-federated micro-frontends`
 
-### �💰 [Personal Finance Advisor](https://github.com/Gaurav-2510/personal-finance-adv)
+### 💰 [Personal Finance Advisor](https://github.com/Gaurav-2510/personal-finance-adv)
 
 A Python-based advisory tool applying LLM reasoning to personal financial planning.
 
@@ -125,15 +135,31 @@ Model Context Protocol server integration and enterprise **AWS Bedrock AgentCore
 
 ---
 
-## GitHub Stats
+## Speaking &amp; Technical Review
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gaurav-2510&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaurav-2510&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
-</p>
+Architecture is a communication discipline — a design that can't be explained to a security
+reviewer and a junior engineer in their own terms isn't finished.
+
+- 🎙️ **Gen AI Center of Excellence** — presented and defended agentic system architecture to the CoE design review board
+- 👥 **Engineering demo, 5,000+ engineers** — demonstrated delivered work at an organisation-wide forum
+- 🏛️ **Enterprise Architecture Board** — service boundaries, data ownership and technology selection reviewed against enterprise standards
+- 🔐 **SecOps security reviews** — IAM boundaries, network topology and data handling for agent workloads
+
+---
+
+## A note on the contribution graph
+
+Most of what I build lives in **private enterprise repositories**, so the green squares here
+understate the work considerably. The public repos below are where the engineering practice is
+visible — tests, CI, architecture docs and commit history included — and the
+**[portfolio](https://gaurav-2510.github.io/)** covers the systems I can't open-source.
 
 ---
 
 <p align="center">
-  <i>Open to AI/ML Architect and Lead AI Engineering roles.</i>
+  <b>Open to AI/ML Architect and Principal AI Engineering roles.</b><br>
+  <a href="https://gaurav-2510.github.io/">Portfolio</a> ·
+  <a href="https://gaurav-2510.github.io/resume.html">Résumé</a> ·
+  <a href="https://www.linkedin.com/in/gaurav2510/">LinkedIn</a> ·
+  <a href="mailto:Gkumar25101994@gmail.com">Email</a>
 </p>
